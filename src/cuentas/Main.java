@@ -4,6 +4,7 @@ public class Main {
 
     public static void main(String[] args) {
     	System.out.println("Gestión de cuentas");
+    	System.out.println("******************");
     	operativa_cuenta(10.0f);
     }
 
